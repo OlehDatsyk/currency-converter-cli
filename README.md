@@ -427,5 +427,5 @@ Ideas for extending this project further:
 
 ## 12. License
 
-This project is provided as-is for educational and personal use. Feel free
-to modify and extend it for your own purposes.
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Oleh Datsyk.
+
